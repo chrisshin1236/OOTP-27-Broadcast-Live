@@ -144,6 +144,16 @@ Please use the GitHub Issues tab to report bugs or suggest improvements.
 
 When reporting an issue, include your game language, screen resolution, UI scaling, and a screenshot if possible.
 
+## License
+
+OOTP 27 FOX Live is free for personal, non-commercial use.
+
+- Personal use and private modifications are permitted.
+- Redistribution and commercial use require prior written permission.
+- Sharing links to the official repository and releases is encouraged.
+
+For full terms and conditions, see the [LICENSE](LICENSE) file.
+
 ## Disclaimer
 
 This is an unofficial fan-made project. It is not affiliated with or endorsed by FOX Sports, Major League Baseball, or Out of the Park Developments.
