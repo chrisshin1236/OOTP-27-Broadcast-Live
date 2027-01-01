@@ -7,7 +7,7 @@
 ![Game](https://img.shields.io/badge/game-OOTP_27-green)
 ![Language](https://img.shields.io/badge/support-English%20%7C%20Korean-orange)
 
-[한국어 안내](README_KR.md)
+[한국어 안내 (Korean README)](README_KO.md)
 
 ## Overview
 
@@ -90,11 +90,26 @@ The overlay automatically searches for the most recently saved league. A custom 
 
 ## System Requirements
 
-- Windows
-- Out of the Park Baseball 27
-- Compatible Windows .NET Framework C# compiler
-- Windowed game mode
-- Supported in-game widget layout and UI scaling
+- Windows 10 / 11
+- Out of the Park Baseball 27 (OOTP 27)
+- .NET Framework with C# compiler support
+- English or Korean game interface
+
+## Display Compatibility
+
+The overlay was developed and tested using a game window area of **2880 × 1659 pixels**.
+
+Other resolutions and Windows display scaling settings may cause incorrect positioning, alignment, or data detection.
+
+Universal resolution support is not yet available.
+
+## Beta Notice
+
+This is an early public beta release (v1.8.2).
+
+Compatibility with all PC configurations and game settings has not yet been verified. Bugs and unexpected behavior may occur.
+
+Community feedback and bug reports are greatly appreciated.
 
 ## Known Limitations
 
