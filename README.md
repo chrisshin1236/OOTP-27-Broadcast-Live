@@ -1,6 +1,6 @@
-# OOTP 27 FOX Live
+# OOTP 27 Broadcast Live
 
-**Bring a broadcast-style baseball experience to Out of the Park Baseball 27.**
+**Bring the broadcast experience to your ballpark.**
 
 ![Version](https://img.shields.io/badge/version-1.8.2_beta-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows-blue)
@@ -11,9 +11,11 @@
 
 ## Overview
 
-OOTP 27 FOX Live is an unofficial, fan-made broadcast graphics overlay inspired by FOX baseball broadcasts.
+OOTP 27 Broadcast Live is a free, unofficial live broadcast overlay for Out of the Park Baseball 27.
 
-It transforms the default in-game interface into a more immersive television-style presentation while preserving the original gameplay experience.
+Inspired by modern baseball television graphics, it enhances your gameplay experience with dynamic scoreboards, player cards, team lineups, and real-time pitch information.
+
+Designed for baseball fans who want a more immersive broadcast experience.
 
 ## Screenshots
 
@@ -21,50 +23,54 @@ It transforms the default in-game interface into a more immersive television-sty
 
 ## Features
 
-### Broadcast Scorebug
+### Live Scoreboard
 
-- FOX-inspired scoreboard design
-- Dynamic MLB team colors and logos
-- Live scores, inning, ball-strike count, outs, and baserunners
-- Current pitcher, pitch count, batter, batting order, and batting average
-
-### Live Pitch Graphics
-
-- Pitch type and velocity display
-- MPH and KM/H support
-- Flame effect for pitches reaching 97 MPH or 156 KM/H
+- Professional broadcast-style scorebug
+- Team-specific colors and logos
+- Live score and inning information
+- Ball, strike, and out counts
+- Base runner indicators
+- Current pitcher and pitch count
+- Current batter, batting order, and batting average
 
 ### Dynamic Player Cards
 
-- Player portraits and team-specific colors
-- Batter jersey numbers
-- Season statistics and today's performance
-- Key player ratings and matchup ratings
+- Player portraits and jersey numbers
+- Current season statistics
+- In-game performance
+- Batter statistics: AVG, OBP, OPS, HR, RBI
+- Pitcher statistics: ERA, IP, SO, and other relevant records
+- Player ratings and matchup ratings
 - Pitcher stamina indicator
-- Role-specific pitching records: W-L, W-HLD, or W-SV when the required data is available
 
-### Lineup Graphics
+### Team Lineups
 
-- Team-colored starting lineups
-- Current batter highlighting
+- Team-specific lineup graphics
 - Player positions and season statistics
-- Home and away team identification
+- Active batter highlighting
+- Home and away team lineup panels
+
+### Live Pitch Information
+
+- Real-time pitch type and velocity
+- MPH and KM/H support
+- Flame effects for pitches reaching 97 MPH or higher
 
 ### Language Support
 
-- English OOTP interface
-- Korean OOTP interface
-- English broadcast graphics across both supported languages
+- English OOTP 27 interface
+- Korean OOTP 27 interface
+- English broadcast-style graphics in both supported game languages
 
 ## Download
 
 Download the latest version from the [GitHub Releases](../../releases) page.
 
-**Current version:** v1.8.2 Beta
+**Current version: v1.8.2 Beta**
 
 ## Installation & Quick Start
 
-1. Download `OOTP27-FOX-Live-v1.8.2-beta.zip` from the Releases page.
+1. Download `OOTP27-Broadcast-Live-v1.8.2-beta.zip` from the Releases page.
 2. Extract all files into a folder of your choice.
 3. Launch Out of the Park Baseball 27.
 4. Double-click `Start.cmd` to compile and launch the overlay.
@@ -77,33 +83,10 @@ For detailed instructions, keyboard shortcuts, and troubleshooting, refer to the
 - `Readme-EN.txt` — English user guide
 - `Readme-KO.txt` — Korean user guide
 
-## Updating
-
-Download the latest release, extract it into a new folder, and close the previous overlay before launching the new version.
-
-## Keyboard Shortcuts
-
-| Shortcut | Function |
-|---|---|
-| Ctrl + Alt + B | Toggle entire overlay |
-| Ctrl + Alt + L | Toggle lineup graphics |
-| Ctrl + Alt + C | Toggle player cards |
-| Ctrl + Alt + S | Capture screenshot |
-| Ctrl + Alt + M | Reposition scoreboard |
-| Ctrl + Alt + Q | Exit overlay |
-
-## Optional CSV Data
-
-Exporting CSV data from your OOTP save enables additional pitcher statistics and role-specific records.
-
-Without the required data, pitcher cards fall back to standard win-loss records.
-
-The overlay automatically searches for the most recently saved league. A custom league path can also be specified using `SavePath.txt`.
-
 ## System Requirements
 
 - Windows 10 / 11
-- Out of the Park Baseball 27 (OOTP 27)
+- Out of the Park Baseball 27
 - .NET Framework with C# compiler support
 - English or Korean game interface
 
@@ -117,36 +100,31 @@ Universal resolution support is not yet available.
 
 ## Beta Notice
 
-This is an early public beta release (v1.8.2).
+This is an early public beta release.
 
 Compatibility with all PC configurations and game settings has not yet been verified. Bugs and unexpected behavior may occur.
 
 Community feedback and bug reports are greatly appreciated.
 
-## Known Limitations
+## Updating
 
-This project is currently in public beta.
+Download the latest release, extract it into a new folder, and close the previous overlay before launching the new version.
 
-- Developed around a 2880 × 1659 game area and a specific widget layout.
-- Other resolutions and UI scaling settings are not fully supported.
-- Screen-based data recognition may occasionally produce incorrect or missing information.
-- Custom teams, fonts, and layouts may affect recognition accuracy.
-- Korean box score parsing is not currently supported for supplemental pitching records.
-- Compatibility across different Windows configurations is still being tested.
+## Feedback & Bug Reports
 
-## Privacy
+If you encounter a bug or have a feature suggestion, please open an issue through [GitHub Issues](../../issues).
 
-Game information is processed locally on your computer. The overlay does not require an online account or cloud-based processing.
+When reporting an issue, please include:
 
-## Feedback and Bug Reports
-
-Please use the GitHub Issues tab to report bugs or suggest improvements.
-
-When reporting an issue, include your game language, screen resolution, UI scaling, and a screenshot if possible.
+- Screen resolution
+- Windows display scaling
+- Game language
+- Overlay version
+- A screenshot of the issue, if available
 
 ## License
 
-OOTP 27 FOX Live is free for personal, non-commercial use.
+OOTP 27 Broadcast Live is free for personal, non-commercial use.
 
 - Personal use and private modifications are permitted.
 - Redistribution and commercial use require prior written permission.
@@ -156,10 +134,16 @@ For full terms and conditions, see the [LICENSE](LICENSE) file.
 
 ## Disclaimer
 
-This is an unofficial fan-made project. It is not affiliated with or endorsed by FOX Sports, Major League Baseball, or Out of the Park Developments.
+This is an unofficial fan-made project and is not affiliated with, endorsed by, or sponsored by OOTP Developments, Major League Baseball, or FOX Sports.
 
-All third-party trademarks and branding belong to their respective owners.
+Third-party trademarks, team logos, player images, and other intellectual property remain the property of their respective owners.
 
-## Development
+The distribution package does not include original game asset files.
 
-Created as a personal project by chrisshin1236, with AI-assisted development.
+## Author
+
+**chrisshin1236**
+
+Created for baseball fans and the OOTP community.
+
+Enjoy the game. Enjoy the broadcast.
