@@ -56,18 +56,30 @@ It transforms the default in-game interface into a more immersive television-sty
 - Korean OOTP interface
 - English broadcast graphics across both supported languages
 
-## Installation
+## Download
 
-1. Download the latest ZIP package from the [Releases](../../releases) page.
-2. Extract all files into a new folder.
-3. Launch OOTP 27 in windowed mode.
-4. Make sure the original scoreboard, lineups, player cards, and on-field player labels are visible.
-5. Run `Start.cmd`.
-6. Enter a game and enjoy the broadcast experience.
+Download the latest version from the [GitHub Releases](../../releases) page.
 
-The launcher uses the Windows .NET Framework C# compiler to build the overlay executable.
+**Current version:** v1.8.2 Beta
 
-No modification to the original game installation, skins, or save files is required.
+## Installation & Quick Start
+
+1. Download `OOTP27-FOX-Live-v1.8.2-beta.zip` from the Releases page.
+2. Extract all files into a folder of your choice.
+3. Launch Out of the Park Baseball 27.
+4. Double-click `Start.cmd` to compile and launch the overlay.
+5. Enter a game in OOTP 27.
+
+No modification of the original OOTP 27 game files is required.
+
+For detailed instructions, keyboard shortcuts, and troubleshooting, refer to the included documentation:
+
+- `Readme-EN.txt` — English user guide
+- `Readme-KO.txt` — Korean user guide
+
+## Updating
+
+Download the latest release, extract it into a new folder, and close the previous overlay before launching the new version.
 
 ## Keyboard Shortcuts
 
