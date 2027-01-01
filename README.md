@@ -1,2 +1,128 @@
-# OOTP-27-Fox-Live
-A FOX-inspired live broadcast graphics overlay for OOTP 27, featuring dynamic scorebugs, player cards, lineups, and pitch tracking.
+# OOTP 27 FOX Live
+
+**Bring a broadcast-style baseball experience to Out of the Park Baseball 27.**
+
+![Version](https://img.shields.io/badge/version-1.8.2_beta-blue)
+![Platform](https://img.shields.io/badge/platform-Windows-blue)
+![Game](https://img.shields.io/badge/game-OOTP_27-green)
+![Language](https://img.shields.io/badge/support-English%20%7C%20Korean-orange)
+
+[한국어 안내](README_KR.md)
+
+## Overview
+
+OOTP 27 FOX Live is an unofficial, fan-made broadcast graphics overlay inspired by FOX baseball broadcasts.
+
+It transforms the default in-game interface into a more immersive television-style presentation while preserving the original gameplay experience.
+
+## Screenshots
+
+![Gameplay Preview](screenshots/gameplay.webp)
+
+## Features
+
+### Broadcast Scorebug
+
+- FOX-inspired scoreboard design
+- Dynamic MLB team colors and logos
+- Live scores, inning, ball-strike count, outs, and baserunners
+- Current pitcher, pitch count, batter, batting order, and batting average
+
+### Live Pitch Graphics
+
+- Pitch type and velocity display
+- MPH and KM/H support
+- Flame effect for pitches reaching 97 MPH or 156 KM/H
+
+### Dynamic Player Cards
+
+- Player portraits and team-specific colors
+- Batter jersey numbers
+- Season statistics and today's performance
+- Key player ratings and matchup ratings
+- Pitcher stamina indicator
+- Role-specific pitching records: W-L, W-HLD, or W-SV when the required data is available
+
+### Lineup Graphics
+
+- Team-colored starting lineups
+- Current batter highlighting
+- Player positions and season statistics
+- Home and away team identification
+
+### Language Support
+
+- English OOTP interface
+- Korean OOTP interface
+- English broadcast graphics across both supported languages
+
+## Installation
+
+1. Download the latest ZIP package from the [Releases](../../releases) page.
+2. Extract all files into a new folder.
+3. Launch OOTP 27 in windowed mode.
+4. Make sure the original scoreboard, lineups, player cards, and on-field player labels are visible.
+5. Run `Start.cmd`.
+6. Enter a game and enjoy the broadcast experience.
+
+The launcher uses the Windows .NET Framework C# compiler to build the overlay executable.
+
+No modification to the original game installation, skins, or save files is required.
+
+## Keyboard Shortcuts
+
+| Shortcut | Function |
+|---|---|
+| Ctrl + Alt + B | Toggle entire overlay |
+| Ctrl + Alt + L | Toggle lineup graphics |
+| Ctrl + Alt + C | Toggle player cards |
+| Ctrl + Alt + S | Capture screenshot |
+| Ctrl + Alt + M | Reposition scoreboard |
+| Ctrl + Alt + Q | Exit overlay |
+
+## Optional CSV Data
+
+Exporting CSV data from your OOTP save enables additional pitcher statistics and role-specific records.
+
+Without the required data, pitcher cards fall back to standard win-loss records.
+
+The overlay automatically searches for the most recently saved league. A custom league path can also be specified using `SavePath.txt`.
+
+## System Requirements
+
+- Windows
+- Out of the Park Baseball 27
+- Compatible Windows .NET Framework C# compiler
+- Windowed game mode
+- Supported in-game widget layout and UI scaling
+
+## Known Limitations
+
+This project is currently in public beta.
+
+- Developed around a 2880 × 1659 game area and a specific widget layout.
+- Other resolutions and UI scaling settings are not fully supported.
+- Screen-based data recognition may occasionally produce incorrect or missing information.
+- Custom teams, fonts, and layouts may affect recognition accuracy.
+- Korean box score parsing is not currently supported for supplemental pitching records.
+- Compatibility across different Windows configurations is still being tested.
+
+## Privacy
+
+Game information is processed locally on your computer. The overlay does not require an online account or cloud-based processing.
+
+## Feedback and Bug Reports
+
+Please use the GitHub Issues tab to report bugs or suggest improvements.
+
+When reporting an issue, include your game language, screen resolution, UI scaling, and a screenshot if possible.
+
+## Disclaimer
+
+This is an unofficial fan-made project. It is not affiliated with or endorsed by FOX Sports, Major League Baseball, or Out of the Park Developments.
+
+All third-party trademarks and branding belong to their respective owners.
+
+## Development
+
+Created as a personal project by chrisshin1236, with AI-assisted development.
